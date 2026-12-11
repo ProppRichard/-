@@ -1,0 +1,6 @@
+{
+  "name": "Интерактивный читатель",
+  "description": "Интерактивный читатель текстов с распознаванием фото, контекстным переводом слов, озвучкой и локальным словарём",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
